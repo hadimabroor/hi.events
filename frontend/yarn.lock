@@ -1523,10 +1523,10 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-code/-/extension-code-2.26.3.tgz#225dcc11934670184eaff07fd7219670a8d131e1"
   integrity sha512-bAkUNzV+tA1J1RYbtbAGTFqkRw9+yRpAd+d3S9jy/dAD+uOe1ZD1EIngyEf2GTonnoy4bpDYtytbCjUt9PozoA==
 
-"@tiptap/extension-color@^2.11.7":
-  version "2.26.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-color/-/extension-color-2.26.3.tgz#265e0269eabf72c1b4cc33aeaa9c9f6e135198cd"
-  integrity sha512-ijwfLpLWXDi797aKtQLPnMYrIQuC2g/Sqw+1k+tDNCfAgqK1LaALGiqf8j1vAcdE0tHdl37PIjud3Qv0hh6J5w==
+"@tiptap/extension-color@^2.27.1":
+  version "2.27.1"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-color/-/extension-color-2.27.1.tgz#3936a5b8e2e95126bcd20130c18c72061dc331f8"
+  integrity sha512-raYRsdG2tZvVvY1LV/VTZnDG44Y0xRBwo5CZEat0OUqdx34dfvCtYm8HIOTyWBwr7OOW+yR4O1Vc2zFkmfthZw==
 
 "@tiptap/extension-document@^2.26.3":
   version "2.26.3"
