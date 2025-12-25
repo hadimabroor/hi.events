@@ -622,6 +622,14 @@
     "@lingui/message-utils" "4.14.1"
     unraw "^3.0.0"
 
+"@lingui/core@5.7.0":
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/@lingui/core/-/core-5.7.0.tgz#f31e889235a7da2538db06379bb7bc01dbd768f5"
+  integrity sha512-eEQCFqjcwCn2lEHsH/I0koMKfwCJFTKG3Bnx6tkVuYmpfmgagbSMKIMot0WFY9gzafKHGsrvZrNDNT4OwdxDIQ==
+  dependencies:
+    "@babel/runtime" "^7.20.13"
+    "@lingui/message-utils" "5.7.0"
+
 "@lingui/format-po@4.14.1":
   version "4.14.1"
   resolved "https://registry.yarnpkg.com/@lingui/format-po/-/format-po-4.14.1.tgz#30c9c68b8afd1ed181277b5c8c36dcb8982447c4"
@@ -632,16 +640,13 @@
     date-fns "^3.6.0"
     pofile "^1.1.4"
 
-"@lingui/macro@^4.7.0":
-  version "4.14.1"
-  resolved "https://registry.yarnpkg.com/@lingui/macro/-/macro-4.14.1.tgz#52d37bf5ff566b985887a3c23c66482f5b8895ff"
-  integrity sha512-kVAe78Sj4a74GJTOOqoAzxZgsgqPfcBFQC1akXMlAv9r4bX7zvbMov2cQVWjvix0waetwxo3oVqlSozsa8UPAw==
+"@lingui/macro@^5.7.0":
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/@lingui/macro/-/macro-5.7.0.tgz#7c2f4bace9541f18047f45a0fe2c7681371dde37"
+  integrity sha512-XDB3obEo/R+HXXCxkEvDyvz7u/m5VlkbyHiXeq2eTFXfzLMXI7wLUyVDbxKysXkqmYcBgzmRUYDTRcA+mUoIKg==
   dependencies:
-    "@babel/runtime" "^7.20.13"
-    "@babel/types" "^7.20.7"
-    "@lingui/conf" "4.14.1"
-    "@lingui/core" "4.14.1"
-    "@lingui/message-utils" "4.14.1"
+    "@lingui/core" "5.7.0"
+    "@lingui/react" "5.7.0"
 
 "@lingui/message-utils@4.14.1":
   version "4.14.1"
@@ -650,6 +655,22 @@
   dependencies:
     "@messageformat/parser" "^5.0.0"
     js-sha256 "^0.10.1"
+
+"@lingui/message-utils@5.7.0":
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/@lingui/message-utils/-/message-utils-5.7.0.tgz#f47176627f54c1e31220bea7c458b1a756532836"
+  integrity sha512-yJKzPjJCLz8EkjqExxEBrioiKZtgxgLubOwzjSiZ8n1omuoyeRAqdKkmeOP/fPW2QpkQv33qLqfLtBhrIVJkeg==
+  dependencies:
+    "@messageformat/parser" "^5.0.0"
+    js-sha256 "^0.10.1"
+
+"@lingui/react@5.7.0":
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/@lingui/react/-/react-5.7.0.tgz#6a4ca44234c57c4eaa6b2035c6873ca8e69599e9"
+  integrity sha512-pz9Gh3JYe4KQTmgebjqUCwEYEsl4V0cwVXFo1jxXCESDc40cuOwGIkdHxj7kfBtfJBdsFSzAPs9UVDDd/Ovpzg==
+  dependencies:
+    "@babel/runtime" "^7.20.13"
+    "@lingui/core" "5.7.0"
 
 "@lingui/react@^4.7.0":
   version "4.14.1"
